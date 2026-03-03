@@ -1,1 +1,5 @@
-# Release Notes
+### Pages
+---
+[text](./home)
+### Release Notes
+---
