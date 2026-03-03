@@ -1,15 +1,31 @@
-### 📂 Documentation
+**Documentation**
+* [[Home]]
+* [[Architecture-Design]]
+* [[Data-Pipeline-Flow]]
 
 ---
 
-* [[Home]]
-* [[Technical-Design]]
-* [[Performance-Benchmark]]
+**Release Notes**
+* [[Release-Notes-Overview]]
+* [[v0.1.0-Release-Notes]]
+* [[v0.2.0-Plan]]
 
-### 🛠️ Developer Guide
+---
+
+**Developer Guides**
 * [[Environment-Setup]]
 * [[Contribution-Guide]]
+* [[Benchmark-Methodology]]
 
-### 🔗 External Links
-* [Project Repository](https://github.com/사용자명/레포이름)
-* [Issue Tracker](https://github.com/사용자명/레포이름/issues)
+---
+
+**Reports**
+* [[Phase-1-Baseline-Report]]
+* [[Phase-2-Performance-Comparison]]
+
+---
+
+**Links**
+* [Main Repository](https://github.com/yadonnn/food-classification)
+* [Issue Tracker](https://github.com/yadonnn/food-classification/issues)
+* [Pull Requests](https://github.com/yadonnn/food-classification/pulls)
